@@ -36,6 +36,8 @@ namespace FifaAttribDbAppPluginTests
 
         public bool SuppressNotifications { get; set; }
 
+        public IEnumerable<IAssetEntry> ModifiedEntries => throw new NotImplementedException();
+
         public event IAssetManagementService.AssetManagerModifiedHandler AssetManagerInitialised;
         public event IAssetManagementService.AssetManagerModifiedHandler AssetManagerModified;
 
@@ -293,6 +295,31 @@ namespace FifaAttribDbAppPluginTests
         }
 
         public void DeleteRes(ResAssetEntry entry)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void DeleteChunk(ChunkAssetEntry chunkAssetEntry)
+        {
+            Chunks.TryRemove(chunkAssetEntry.Id, out _);
+        }
+
+        public void Reset(ILogger logger)
+        {
+            throw new NotImplementedException();
+        }
+
+        public bool AddEbxUnsafe(EbxAssetEntry entry)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void AddResUnsafe(ResAssetEntry entry)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void AddChunkUnsafe(ChunkAssetEntry entry)
         {
             throw new NotImplementedException();
         }
